@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="http://www.example.com"
+xmlns="http://www.example.com"
+elementFormDefault="qualified">
+
+<xs:element name="politician">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="address" type="addressType"/>
+            <xs:element name="age" type="ageType"/>
+            <xs:element name="name" type="nameType"/>
+            <xs:element name="platform" type="platformType"/>
+            <xs:element name="position" type="positionType"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:element>
+
+<xs:simpleType name="addressType">
+    <xs:restriction base="xs:string">
+        <xs:minLength value="10"/>
+        <xs:maxLength value="200"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="ageType">
+    <xs:restriction base="xs:integer">
+        <xs:minInclusive value="25"/>
+        <xs:maxInclusive value="100"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="nameType">
+    <xs:restriction base="xs:string">
+        <xs:minLength value="2"/>
+        <xs:maxLength value="50"/>
+        <xs:pattern value="[A-Z][a-z]+ [A-Z][a-z]+"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="platformType">
+    <xs:restriction base="xs:string">
+        <xs:minLength value="10"/>
+        <xs:maxLength value="300"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="positionType">
+    <xs:restriction base="xs:string">
+        <xs:enumeration value="President"/>
+        <xs:enumeration value="Senator"/>
+        <xs:enumeration value="Congressman"/>
+        <xs:enumeration value="Governor"/>
+        <xs:enumeration value="Mayor"/>
+    </xs:restriction>
+</xs:simpleType>
+
+</xs:schema>

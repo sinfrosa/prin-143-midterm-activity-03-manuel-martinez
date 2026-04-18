@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transaction xmlns="http://www.example.com/transaction" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.example.com/transaction transaction.xsd">
+    <accountNumber>ACC-2024-567890</accountNumber>
+    <amount>1500.00</amount>
+    <date>2026-04-18</date>
+    <remainingBalance>8500.00</remainingBalance>
+    <transactionID>TXN-20260418-001</transactionID>
+    <transactionType>Withdrawal</transactionType>
+</transaction>

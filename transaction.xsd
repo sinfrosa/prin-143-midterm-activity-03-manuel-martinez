@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="http://www.example.com/transaction"
+xmlns="http://www.example.com/transaction"
+elementFormDefault="qualified">
+
+<xs:element name="transaction">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="accountNumber" type="accountNumberType"/>
+            <xs:element name="amount" type="amountType"/>
+            <xs:element name="date" type="xs:date"/>
+            <xs:element name="remainingBalance" type="balanceType"/>
+            <xs:element name="transactionID" type="transactionIDType"/>
+            <xs:element name="transactionType" type="transactionTypeType"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:element>
+
+<xs:simpleType name="accountNumberType">
+    <xs:restriction base="xs:string">
+        <xs:pattern value="ACC-\d{4}-\d{6}"/>
+        <xs:minLength value="15"/>
+        <xs:maxLength value="15"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="amountType">
+    <xs:restriction base="xs:decimal">
+        <xs:minInclusive value="0.01"/>
+        <xs:maxInclusive value="100000.00"/>
+        <xs:fractionDigits value="2"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="balanceType">
+    <xs:restriction base="xs:decimal">
+        <xs:minInclusive value="-50000.00"/>
+        <xs:maxInclusive value="1000000.00"/>
+        <xs:fractionDigits value="2"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="transactionIDType">
+    <xs:restriction base="xs:string">
+        <xs:pattern value="TXN-\d{8}-\d{3}"/>
+        <xs:minLength value="16"/>
+        <xs:maxLength value="16"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="transactionTypeType">
+    <xs:restriction base="xs:string">
+        <xs:enumeration value="Deposit"/>
+        <xs:enumeration value="Withdrawal"/>
+        <xs:enumeration value="Transfer"/>
+    </xs:restriction>
+</xs:simpleType>
+
+</xs:schema>

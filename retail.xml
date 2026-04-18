@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Retail xmlns="http://www.example.com/retail" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.example.com/retail retail.xsd">
+    <brandName>TechBrand</brandName>
+    <prodID>1001</prodID>
+    <price>99.99</price>
+    <description>High-quality wireless headphones with noise cancellation</description>
+    <category>Electronics</category>
+    <stock>50</stock>
+</Retail>

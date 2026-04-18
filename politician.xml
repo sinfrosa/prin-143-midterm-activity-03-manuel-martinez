@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<politician xmlns="http://www.example.com" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.example.com politician.xsd">
+    <address>123 Main Street, Capital City</address>
+    <age>45</age>
+    <name>John Smith</name>
+    <platform>Economic Growth and Education</platform>
+    <position>Senator</position>
+</politician>

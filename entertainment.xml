@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entertainment xmlns="http://www.example.com/entertainment" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.example.com/entertainment entertainment.xsd">
+
+    <movieCategory>Action</movieCategory>
+    <movieDesc>An thrilling adventure movie with spectacular visual effects</movieDesc>
+    <movieID>M001</movieID>
+    <moviePrice>12.99</moviePrice>
+    <name>The Epic Quest</name>
+    <ticketStock>150</ticketStock>
+</entertainment>

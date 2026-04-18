@@ -1,1 +1,1 @@
-# prin-143-midterm-activity-03-manuel-martinez
+# prin-143-midterm-activity-03

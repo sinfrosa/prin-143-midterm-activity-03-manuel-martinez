@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    targetNamespace="http://www.example.com/entertainment"
+    xmlns="http://www.example.com/entertainment"
+    elementFormDefault="qualified">
+
+<xs:element name="entertainment">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="movieCategory" type="movieCategoryType"/>
+            <xs:element name="movieDesc" type="movieDescType"/>
+            <xs:element name="movieID" type="movieIDType"/>
+            <xs:element name="moviePrice" type="moviePriceType"/>
+            <xs:element name="name" type="movieNameType"/>
+            <xs:element name="ticketStock" type="ticketStockType"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:element>
+
+<xs:simpleType name="movieCategoryType">
+    <xs:restriction base="xs:string">
+        <xs:enumeration value="Action"/>
+        <xs:enumeration value="Comedy"/>
+        <xs:enumeration value="Drama"/>
+        <xs:enumeration value="Horror"/>
+        <xs:enumeration value="Romance"/>
+        <xs:enumeration value="Sci-Fi"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="movieDescType">
+    <xs:restriction base="xs:string">
+        <xs:minLength value="10"/>
+        <xs:maxLength value="500"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="movieIDType">
+    <xs:restriction base="xs:string">
+        <xs:pattern value="M\d{3}"/>
+        <xs:minLength value="4"/>
+        <xs:maxLength value="4"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="moviePriceType">
+    <xs:restriction base="xs:decimal">
+        <xs:minInclusive value="5.00"/>
+        <xs:maxInclusive value="50.00"/>
+        <xs:fractionDigits value="2"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="movieNameType">
+    <xs:restriction base="xs:string">
+        <xs:minLength value="1"/>
+        <xs:maxLength value="100"/>
+    </xs:restriction>
+</xs:simpleType>
+
+<xs:simpleType name="ticketStockType">
+    <xs:restriction base="xs:integer">
+        <xs:minInclusive value="0"/>
+        <xs:maxInclusive value="1000"/>
+    </xs:restriction>
+</xs:simpleType>
+
+</xs:schema>
